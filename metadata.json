@@ -1,0 +1,6 @@
+{
+  "name": "RAG Pipeline PDF Chatbot",
+  "description": "An interactive tutorial and platform for uploading PDF documents, designing chunking strategies, generating vector embeddings, and chatting over the localized database via RAG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
